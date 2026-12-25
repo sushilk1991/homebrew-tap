@@ -7,23 +7,23 @@ class Baton < Formula
   # Each host uses its cgo-free release archive and exact manifest digest.
   on_macos do
     on_arm do
-      url "https://github.com/sushilk1991/baton/releases/download/v0.1.1/baton_darwin_arm64.tar.gz"
-      sha256 "3104f0e49a7f26a9ab2299b3e7f068c2dbb9b57b3cba079e666aefec5e657457"
+      url "https://github.com/sushilk1991/baton/releases/download/v0.1.3/baton_darwin_arm64.tar.gz"
+      sha256 "d5b7fc3ee7c4e9331f011df35597c3db3718ae43b42f6fe1d3b25482c83c9b2d"
     end
     on_intel do
-      url "https://github.com/sushilk1991/baton/releases/download/v0.1.1/baton_darwin_amd64.tar.gz"
-      sha256 "53739fcf23c04adac36ce28863f6acf92de559feeb866ce5c410e05756f1a196"
+      url "https://github.com/sushilk1991/baton/releases/download/v0.1.3/baton_darwin_amd64.tar.gz"
+      sha256 "0f4a79e17eed639e507b75915f2e60f2e724f3ca8078ef42d4eacf4ea89cea6d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sushilk1991/baton/releases/download/v0.1.1/baton_linux_arm64.tar.gz"
-      sha256 "07dc0ae4a7526471e6421bf107d6f4ea4de6599586948318ddef1140ead736ff"
+      url "https://github.com/sushilk1991/baton/releases/download/v0.1.3/baton_linux_arm64.tar.gz"
+      sha256 "5995ad383e44565b992b9f0ba707b489fb8f9b6e7a4f0ec88f9a40771d99bc6c"
     end
     on_intel do
-      url "https://github.com/sushilk1991/baton/releases/download/v0.1.1/baton_linux_amd64.tar.gz"
-      sha256 "e4a782b1474ecc6d63981c5f1546cd1d2b2a8f94f158aac2bfb8199018f63599"
+      url "https://github.com/sushilk1991/baton/releases/download/v0.1.3/baton_linux_amd64.tar.gz"
+      sha256 "6bd6d9aa1a76b51b19a43819b337a40bf17b1b603d5f79418ad446bb9c97a183"
     end
   end
 
